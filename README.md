@@ -25,7 +25,7 @@ Historical membership examples use modern outlines. For GDP, this repository use
 
 ## Reproducible notebook
 
-The [GDP coverage notebook](https://nbviewer.org/github/YaokunLee/map-animation-examples/blob/main/examples/wdi-missing-years.ipynb) uses World Bank data and runnable Python to check how missing country-years should appear in an animated map.
+The [GDP coverage notebook](https://github.com/YaokunLee/map-animation-examples/blob/main/examples/wdi-missing-years.ipynb) uses World Bank data and runnable Python to check how missing country-years should appear in an animated map. [Download the executed notebook](https://yaokunlee.github.io/map-animation-examples/notebooks/wdi-missing-years.ipynb) to try the same check on another series.
 
 ## Try the editor
 
