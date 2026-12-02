@@ -23,6 +23,10 @@ This repository is maintained by the product's author. It collects public exampl
 
 Historical membership examples use modern outlines. For GDP, this repository uses nominal GDP in current US dollars, which is affected by price and exchange-rate changes.
 
+## Reproducible notebook
+
+The [GDP coverage notebook](https://nbviewer.org/github/YaokunLee/map-animation-examples/blob/main/examples/wdi-missing-years.ipynb) uses World Bank data and runnable Python to check how missing country-years should appear in an animated map.
+
 ## Try the editor
 
 - [Watch the examples and open their editable templates](https://map-animation.com/#examples)
